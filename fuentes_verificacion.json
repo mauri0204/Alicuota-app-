@@ -1,0 +1,781 @@
+{
+  "_descripcion": "Registro de verificación de Alícuota. Cada valor fue transcrito desde el texto o la tabla del artículo citado. Es independiente de recetas.js: las pruebas automáticas comparan ambos archivos.",
+  "_fecha_verificacion": "2026-11-21",
+  "_responsable_tecnico": "Mauricio Salas-Salinas: revisó las 26 fichas originales el 21/11/2026 y definió el pH del 9K (1.5–1.9). Fichas de manuales oficiales agregadas el 21/11/2026.",
+  "referencias": {
+    "silverman1959": {
+      "apa": "Silverman, M. P., & Lundgren, D. G. (1959). Studies on the chemoautotrophic iron bacterium Ferrobacillus ferrooxidans: I. An improved medium and a harvesting procedure for securing high cell yields. Journal of Bacteriology, 77(5), 642–647. https://doi.org/10.1128/jb.77.5.642-647.1959",
+      "como_se_verifico": "Datos bibliográficos verificados (PMC290434). El texto es un escaneo de 1959 que no se pudo leer; la composición se tomó de Ehrlich (2004), que la reporta."
+    },
+    "ehrlich2004": {
+      "apa": "Ehrlich, H. L. (2004). Beginnings of rational bioleaching and highlights in the development of biohydrometallurgy: A brief history. The European Journal of Mineral Processing and Environmental Protection, 4(2), 102–112.",
+      "como_se_verifico": "PDF del artículo leído."
+    },
+    "wang2014": {
+      "apa": "Wang, Y. J., Li, D. P., Liu, C., Zhan, G. Q., & He, X. H. (2014). A novel regeneration of iron citrate solution by biooxidation of iron-oxidizing bacteria. Journal of Industrial Microbiology and Biotechnology, 41(11), 1725–1729. https://doi.org/10.1007/s10295-014-1510-8",
+      "como_se_verifico": "Fragmento de Materiales y métodos en la página de la editorial; metadatos en Crossref."
+    },
+    "braddock1984": {
+      "apa": "Braddock, J. F., Luong, H. V., & Brown, E. J. (1984). Growth kinetics of Thiobacillus ferrooxidans isolated from arsenic mine drainage. Applied and Environmental Microbiology, 48(1), 48–55. https://doi.org/10.1128/aem.48.1.48-55.1984",
+      "como_se_verifico": "Texto del PDF (sección Growth medium); metadatos en Crossref."
+    },
+    "tang2024": {
+      "apa": "Tang, D., Xi, Y., Song, W., Li, M., Liu, Y., Lin, Y., Zhang, R., & Mao, A. (2024). Design and synthesis of quorum-sensing agonist for improving biofilm formation and the application of Acidithiobacillus thiooxidans in bioleaching. Frontiers in Microbiology, 15, Article 1465633. https://doi.org/10.3389/fmicb.2024.1465633",
+      "como_se_verifico": "Texto completo leído (sección 2.1.1)."
+    },
+    "ticona2025": {
+      "apa": "Ticona, A. R. P., Santos, K. C. R., Ramirez-Arua, H. E., Castellanos, R., Silva, J. P., Hamann, P. R. V., Noronha, E. F., & Lopes, F. A. C. (2025). Functional characterization, genome assembly, and annotation of Geobacillus sp. G4 isolated from a geothermal field in Tacna, Peru. Microorganisms, 13(6), Article 1374. https://doi.org/10.3390/microorganisms13061374",
+      "como_se_verifico": "Texto completo leído (sección 2.1). Artículo del Dr. Alonso R. Poma Ticona, licencia CC BY."
+    },
+    "kojima2022": {
+      "apa": "Kojima, K., & Sudo, Y. (2022). Expression of microbial rhodopsins in Escherichia coli and their extraction and purification using styrene-maleic acid copolymers. STAR Protocols, 3(1), Article 101046. https://doi.org/10.1016/j.xpro.2021.101046",
+      "como_se_verifico": "Tabla del artículo en PMC (PMC8693275); metadatos en Crossref."
+    },
+    "collins2013": {
+      "apa": "Collins, T., Azevedo-Silva, J., da Costa, A., Branca, F., Machado, R., & Casal, M. (2013). Batch production of a silk-elastin-like protein in E. coli BL21(DE3): Key parameters for optimisation. Microbial Cell Factories, 12, Article 21. https://doi.org/10.1186/1475-2859-12-21",
+      "como_se_verifico": "Tabla 1 del artículo en PMC (PMC3623843); metadatos en Crossref."
+    },
+    "green2013": {
+      "apa": "Green, R., & Rogers, E. J. (2013). Transformation of chemically competent E. coli. Methods in Enzymology, 529, 329–336. https://doi.org/10.1016/B978-0-12-418687-3.00028-8",
+      "como_se_verifico": "Tabla del artículo en PMC (PMC4037286); metadatos en Crossref."
+    },
+    "wang2018": {
+      "apa": "Wang, B., LaMattina, J. W., Badding, E. D., Gadsby, L. K., Grove, T. L., & Booker, S. J. (2018). Using peptide mimics to study the biosynthesis of the side-ring system of nosiheptide. Methods in Enzymology, 606, 241–268. https://doi.org/10.1016/bs.mie.2018.06.005",
+      "como_se_verifico": "Tabla 1 del artículo en PMC (PMC6501191); autores en la página de PMC."
+    },
+    "ghuge2023": {
+      "apa": "Ghuge, A. A., Anderson, R. A., Gottfried, S., Daube, C., Koloamatangi, S. M. B. M. J., Schiemann, A. H., & Sattlegger, E. (2023). Rapid yeast-based screen for functionally relevant amino acids (RS-FRAA) in a protein. STAR Protocols, 4(1), Article 101545. https://doi.org/10.1016/j.xpro.2022.101545",
+      "como_se_verifico": "Tabla 'YPD solid medium' en PMC (PMC9898782); metadatos en Crossref."
+    },
+    "siqueira2011": {
+      "apa": "Siqueira, V. M., Oliveira, H. M. B., Santos, C., Paterson, R. R. M., Gusmão, N. B., & Lima, N. (2011). Filamentous fungi in drinking water, particularly in relation to biofilm formation. International Journal of Environmental Research and Public Health, 8(2), 456–469. https://doi.org/10.3390/ijerph8020456",
+      "como_se_verifico": "Tabla 2 leída completa en el sitio de la revista (licencia CC BY)."
+    },
+    "arjyal2020": {
+      "apa": "Arjyal, C., KC, J., & Neupane, S. (2020). Prevalence of methicillin-resistant Staphylococcus aureus in shrines. International Journal of Microbiology, 2020, Article 7981648. https://doi.org/10.1155/2020/7981648",
+      "como_se_verifico": "Tabla 5 del artículo en PMC (PMC7068152); metadatos en Crossref."
+    },
+    "liu2022": {
+      "apa": "Liu, Y., Chen, Q., Song, C., Xu, Z., Yang, S., & Li, X. (2022). Efficient isolation of mouse deletion mutant embryonic stem cells by CRISPR. STAR Protocols, 3(2), Article 101436. https://doi.org/10.1016/j.xpro.2022.101436",
+      "como_se_verifico": "Tablas del artículo en PMC (PMC9184805); metadatos en Crossref."
+    },
+    "boehm2023": {
+      "apa": "Boehm, D., & Ott, M. (2023). A flow cytometry-based assay to investigate HIV-1 expression in SMYD5 shRNA containing primary CD4+ T cells. STAR Protocols, 4(4), Article 102694. https://doi.org/10.1016/j.xpro.2023.102694",
+      "como_se_verifico": "Tabla 3 del artículo en PMC (PMC10751565); metadatos en Crossref."
+    },
+    "xu2009": {
+      "apa": "Xu, X.-M., Yoo, M.-H., Carlson, B. A., Gladyshev, V. N., & Hatfield, D. L. (2009). Simultaneous knockdown of the expression of two genes using multiple shRNAs and subsequent knock-in of their expression. Nature Protocols, 4(9), 1338–1348. https://doi.org/10.1038/nprot.2009.145",
+      "como_se_verifico": "Tabla del artículo en PMC (PMC2753455); metadatos en Crossref."
+    },
+    "gonzalez2010": {
+      "apa": "Gonzalez, B., Schwimmer, L. J., Fuller, R. P., Ye, Y., Asawapornmongkol, L., & Barbas, C. F., III. (2010). Modular system for the construction of zinc-finger libraries and proteins. Nature Protocols, 5(4), 791–810. https://doi.org/10.1038/nprot.2010.34",
+      "como_se_verifico": "Tabla del artículo en PMC (PMC2855653, ligación de clon); metadatos en Crossref."
+    },
+    "turner2023": {
+      "apa": "Turner, H. L., Jackson, A. M., Richey, S. T., Sewall, L. M., Antanasijevic, A., Hangartner, L., & Ward, A. B. (2023). Protocol for analyzing antibody responses to glycoprotein antigens using electron-microscopy-based polyclonal epitope mapping. STAR Protocols, 4(3), Article 102476. https://doi.org/10.1016/j.xpro.2023.102476",
+      "como_se_verifico": "Tabla '1× PBS pH 7.5' en PMC (PMC10400963); metadatos en Crossref."
+    },
+    "greenwood2025": {
+      "apa": "Greenwood, B., David, K., & Stuart, D. (2025). Integrated membrane yeast two-hybrid system for the analysis of membrane protein complexes. Bio-protocol, 15(16), Article e5418. https://doi.org/10.21769/BioProtoc.5418",
+      "como_se_verifico": "Tabla del artículo en PMC (PMC12378420); metadatos en Crossref."
+    },
+    "cshTBE2006": {
+      "apa": "TBE buffer. (2006). Cold Spring Harbor Protocols, 2006(1), pdb.rec8458. https://doi.org/10.1101/pdb.rec8458",
+      "como_se_verifico": "Receta en la página de la revista; metadatos en Crossref (sin autores declarados)."
+    },
+    "cshSDS2006": {
+      "apa": "SDS (10%) stock solution. (2006). Cold Spring Harbor Protocols, 2006(1), pdb.rec10480. https://doi.org/10.1101/pdb.rec10480",
+      "como_se_verifico": "Receta en la página de la revista."
+    },
+    "ccm80": {
+      "apa": "Czech Collection of Microorganisms. (s.f.). Medium 80 [Medio de cultivo para bacterias oxidantes de hierro]. Masaryk University. https://sci.muni.cz/ccm/bakterie/html_med/M80.HTM",
+      "como_se_verifico": "Ficha de la colección (manual de colección de cultivos). Solo se usa la preparación en dos soluciones (700 + 300 mL, esterilizadas por separado)."
+    },
+    "bamM91": {
+      "apa": "U.S. Food and Drug Administration. (2001). BAM media M91: MacConkey agar. En Bacteriological Analytical Manual. https://www.fda.gov/food/laboratory-methods-food/bam-media-m91-macconkey-agar",
+      "como_se_verifico": "Página oficial de la FDA leída (manual oficial, no paper)."
+    },
+    "bamM114": {
+      "apa": "U.S. Food and Drug Administration. (2001). BAM media M114: Nutrient broth. En Bacteriological Analytical Manual. https://www.fda.gov/food/laboratory-methods-food/bam-media-m114-nutrient-broth",
+      "como_se_verifico": "Página oficial de la FDA leída (manual oficial, no paper)."
+    },
+    "bamM138": {
+      "apa": "U.S. Food and Drug Administration. (2001). BAM media M138: Simmons citrate agar. En Bacteriological Analytical Manual. https://www.fda.gov/food/laboratory-methods-food/bam-media-m138-simmons-citrate-agar",
+      "como_se_verifico": "Página oficial de la FDA leída (manual oficial, no paper)."
+    },
+    "bamM152": {
+      "apa": "U.S. Food and Drug Administration. (2001). BAM media M152: Trypticase (tryptic) soy agar. En Bacteriological Analytical Manual. https://www.fda.gov/food/laboratory-methods-food/bam-media-m152-trypticase-tryptic-soy-agar",
+      "como_se_verifico": "Página oficial de la FDA leída (manual oficial, no paper)."
+    },
+    "bamM192": {
+      "apa": "U.S. Food and Drug Administration. (2005). BAM media M192: Buffered peptone water (BPW). En Bacteriological Analytical Manual. https://www.fda.gov/food/laboratory-methods-food/bam-media-m192-buffered-peptone-water-bpw",
+      "como_se_verifico": "Página oficial de la FDA leída (manual oficial, no paper)."
+    },
+    "cdc2008": {
+      "apa": "Rutala, W. A., Weber, D. J., & Healthcare Infection Control Practices Advisory Committee. (2008). Guideline for disinfection and sterilization in healthcare facilities, 2008: Chemical disinfectants. Centers for Disease Control and Prevention. https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/chemical-disinfectants.html",
+      "como_se_verifico": "Página oficial de los CDC leída (guía oficial, no paper; actualizada en 2023)."
+    },
+    "gussow1989": {
+      "apa": "Güssow, D., & Clackson, T. (1989). Direct clone characterization from plaques and colonies by the polymerase chain reaction. Nucleic Acids Research, 17(10), 4000. https://doi.org/10.1093/nar/17.10.4000",
+      "como_se_verifico": "Solo datos bibliográficos (PMC317898); el texto es un escaneo que no se pudo leer."
+    }
+  },
+  "fichas": [
+    {
+      "receta": "9k",
+      "refs": [
+        "silverman1959",
+        "ehrlich2004",
+        "wang2014",
+        "ccm80"
+      ],
+      "ubicacion": "Ehrlich (2004), texto sobre Silverman y Lundgren (1959a); Wang et al. (2014), Materials and methods; preparación en dos soluciones según CCM medio 80",
+      "valores_g_L": {
+        "(NH4)2SO4": 3.0,
+        "KCl": 0.1,
+        "K2HPO4": 0.5,
+        "MgSO4·7H2O": 0.5,
+        "Ca(NO3)2": 0.01,
+        "FeSO4·7H2O": 44.22
+      },
+      "ph": "1.5–1.9 (criterio del revisor técnico, 21/11/2026); original 3.5 (Ehrlich, 2004)",
+      "discrepancias": [
+        "Wang et al. (2014) usan pH inicial 1.7–1.9 y escriben Ca(NO3)2·4H2O.",
+        "Wang et al. (2014) indican 0.15 mol/L de FeSO4·7H2O 'aprox. 44.5 g/L', pero 0.15 mol/L equivalen a 41.7 g/L; por esa inconsistencia no se usa su valor de hierro.",
+        "El nombre 9K se refiere a ~9 g/L de hierro (Ehrlich, 2004).",
+        "CCM medio 80 usa 2 g/L de (NH4)2SO4 y 40 g/L de FeSO4·7H2O; de esa ficha solo se toma la preparación por partes."
+      ],
+      "partes": {
+        "A_fraccion_volumen": 0.7,
+        "B_fraccion_volumen": 0.3
+      }
+    },
+    {
+      "receta": "9k-sales",
+      "refs": [
+        "silverman1959",
+        "ehrlich2004",
+        "wang2014"
+      ],
+      "ubicacion": "Igual que 9K, sin FeSO4·7H2O",
+      "valores_g_L": {
+        "(NH4)2SO4": 3.0,
+        "KCl": 0.1,
+        "K2HPO4": 0.5,
+        "MgSO4·7H2O": 0.5,
+        "Ca(NO3)2": 0.01
+      },
+      "discrepancias": [
+        "Control externo: el volumen de referencia del original (1 L final o 700 mL de sales) no se pudo confirmar.",
+        "Errata en Ehrlich (2004): '(NH4)SO4' por (NH4)2SO4."
+      ],
+      "ph": "1.5–1.9 (criterio del revisor técnico)"
+    },
+    {
+      "receta": "tk-mod",
+      "refs": [
+        "braddock1984"
+      ],
+      "ubicacion": "Materials and methods, Growth medium",
+      "valores_g_L": {
+        "MgSO4·7H2O": 0.4,
+        "(NH4)2SO4": 0.4,
+        "KH2PO4": 0.1,
+        "FeSO4·7H2O_rango": [
+          5,
+          30
+        ]
+      },
+      "ph": "1.85–1.95 con H2SO4 10 N",
+      "discrepancias": [
+        "El T&K clásico (Tuovinen y Kelly, 1973) aparece en otras fuentes con 0.4 g/L de K2HPO4·3H2O o KH2PO4 y 33.3–33.4 g/L de FeSO4·7H2O; un artículo lo reporta con 0.3 % de (NH4)2SO4. No se incluyó por estas diferencias y porque el original es de pago."
+      ]
+    },
+    {
+      "receta": "starkey",
+      "refs": [
+        "tang2024"
+      ],
+      "ubicacion": "Sección 2.1.1",
+      "valores_g_L": {
+        "(NH4)2SO4": 0.2,
+        "K2HPO4": 3.0,
+        "CaCl2·H2O": 0.35,
+        "MgSO4·7H2O": 0.5,
+        "FeSO4·7H2O": 0.01,
+        "S0": 10
+      },
+      "ph": "2.0",
+      "discrepancias": [
+        "Otros artículos llaman 'medio Starkey' a fórmulas con 3.0 g/L de (NH4)2SO4 y KH2PO4 en lugar de K2HPO4. Esta ficha corresponde solo a Tang et al. (2024).",
+        "La fuente escribe CaCl2·H2O (monohidrato)."
+      ]
+    },
+    {
+      "receta": "lb-ticona",
+      "refs": [
+        "ticona2025"
+      ],
+      "ubicacion": "Sección 2.1",
+      "valores_g_L": {
+        "Peptona": 10,
+        "Extracto de levadura": 5,
+        "NaCl": 10
+      },
+      "ph": "7 (medio LB a pH 7 en los ensayos de temperatura)",
+      "discrepancias": [
+        "La fuente usa peptona; otras fórmulas de LB usan triptona (Kojima y Sudo, 2022)."
+      ]
+    },
+    {
+      "receta": "cribado-enzimatico",
+      "refs": [
+        "ticona2025",
+        "kojima2022"
+      ],
+      "ubicacion": "Ticona et al. (2025), sección 2.1; agar 15 g/L de Kojima y Sudo (2022)",
+      "valores_g_L": {
+        "Peptona": 10,
+        "Extracto de levadura": 5,
+        "NaCl": 10,
+        "Agar": 15
+      },
+      "sustratos_g_L": {
+        "Almidón de papa": 10,
+        "Carboximetilcelulosa (CMC)": 10,
+        "Pectina": 5,
+        "Xilano de avena": 10,
+        "Caseína": 10,
+        "Tributirina_mL_L": 5
+      },
+      "discrepancias": [
+        "Ticona et al. (2025) no indican la cantidad de agar; se tomó 15 g/L de Kojima y Sudo (2022). Receta marcada como 'adaptada'."
+      ]
+    },
+    {
+      "receta": "tris-hcl-100",
+      "refs": [
+        "ticona2025"
+      ],
+      "ubicacion": "Sección 2.1 (Tris-HCl 100 mM, pH 8)",
+      "valores": {
+        "Tris_mM": 100,
+        "pH": 8.0,
+        "MW_Tris_g_mol_calculado": 121.14
+      },
+      "discrepancias": [
+        "La masa de Tris base se calcula con el peso molecular obtenido de pesos atómicos estándar (C4H11NO3)."
+      ]
+    },
+    {
+      "receta": "lb-agar",
+      "refs": [
+        "kojima2022"
+      ],
+      "ubicacion": "Tabla 'LB/agar plate'",
+      "valores_g_L": {
+        "Triptona": 10,
+        "Extracto de levadura": 5,
+        "NaCl": 10,
+        "Agar": 15
+      },
+      "discrepancias": []
+    },
+    {
+      "receta": "tb",
+      "refs": [
+        "collins2013"
+      ],
+      "ubicacion": "Tabla 1",
+      "valores_g_L": {
+        "Glicerol": 5,
+        "Triptona": 12,
+        "Extracto de levadura": 24,
+        "KH2PO4": 2.31,
+        "K2HPO4": 12.54
+      },
+      "discrepancias": []
+    },
+    {
+      "receta": "soc",
+      "refs": [
+        "green2013"
+      ],
+      "ubicacion": "Tabla 'SOC media' (por 100 mL)",
+      "valores_por_100_mL": {
+        "Extracto de levadura_g": 0.5,
+        "Triptona_g": 2.0,
+        "NaCl 3 M_mL": 0.33,
+        "KCl 1 M_mL": 0.25,
+        "MgCl2 1 M_mL": 1,
+        "MgSO4 1 M_mL": 1,
+        "Glucosa 1.1 M_mL": 1.82
+      },
+      "discrepancias": [
+        "La fuente autoclava la glucosa junto con el resto; otras fuentes la agregan estéril después."
+      ]
+    },
+    {
+      "receta": "m9",
+      "refs": [
+        "wang2018"
+      ],
+      "ubicacion": "Tabla 1",
+      "valores": {
+        "Sales 20×_g_L": {
+          "Na2HPO4 anhidro": 136,
+          "KH2PO4": 60,
+          "NaCl": 10,
+          "NH4Cl": 20
+        },
+        "por_4_L": {
+          "Sales 20×_mL": 200,
+          "Glucosa 40 % p/v_mL": 40,
+          "CaCl2 1 M_mL": 0.4,
+          "MgSO4 1 M_mL": 8
+        }
+      },
+      "ph": "7.4 con HCl y KOH",
+      "discrepancias": []
+    },
+    {
+      "receta": "ypd",
+      "refs": [
+        "ghuge2023"
+      ],
+      "ubicacion": "Tabla 'YPD solid medium'",
+      "valores_por_L": {
+        "Extracto de levadura_g": 10,
+        "Peptona_g": 20,
+        "Agar_g": 20,
+        "Glucosa 40 %_mL": 50
+      },
+      "discrepancias": []
+    },
+    {
+      "receta": "sda",
+      "refs": [
+        "siqueira2011"
+      ],
+      "ubicacion": "Tabla 2",
+      "valores_g_L": {
+        "Peptona micológica": 10,
+        "Glucosa": 40,
+        "Agar": 15
+      },
+      "ph": "5.4–5.8",
+      "discrepancias": []
+    },
+    {
+      "receta": "pda",
+      "refs": [
+        "siqueira2011"
+      ],
+      "ubicacion": "Tabla 2",
+      "valores_g_L": {
+        "Extracto de papa": 4,
+        "Glucosa": 20,
+        "Agar": 15
+      },
+      "ph": "5.4–5.8",
+      "discrepancias": [
+        "La fuente usa extracto de papa deshidratado (4 g/L), no infusión de papa fresca."
+      ]
+    },
+    {
+      "receta": "mea",
+      "refs": [
+        "siqueira2011"
+      ],
+      "ubicacion": "Tabla 2",
+      "valores_g_L": {
+        "Extracto de malta": 20,
+        "Peptona": 1,
+        "Glucosa": 20,
+        "Agar": 20
+      },
+      "ph": "5.0–5.5",
+      "discrepancias": []
+    },
+    {
+      "receta": "czapek",
+      "refs": [
+        "siqueira2011"
+      ],
+      "ubicacion": "Tabla 2",
+      "valores_g_L": {
+        "Solución Czapek_mL": 10,
+        "K2HPO4": 1,
+        "Sacarosa": 30,
+        "Agar": 15
+      },
+      "solucion_czapek_por_100_mL": {
+        "NaNO3": 30,
+        "KCl": 5,
+        "MgSO4·7H2O": 5,
+        "FeSO4·7H2O": 0.1,
+        "ZnSO4·7H2O": 0.1,
+        "CuSO4·5H2O": 0.05
+      },
+      "ph": "6.0–6.4",
+      "discrepancias": []
+    },
+    {
+      "receta": "drbc",
+      "refs": [
+        "siqueira2011"
+      ],
+      "ubicacion": "Tabla 2",
+      "valores_g_L": {
+        "Peptona": 5,
+        "Glucosa": 10,
+        "K2HPO4": 1,
+        "MgSO4·7H2O": 0.5,
+        "Dicloran": 0.002,
+        "Rosa de bengala": 0.025,
+        "Cloranfenicol": 0.1,
+        "Agar": 15
+      },
+      "ph": "5.4–5.8",
+      "discrepancias": [
+        "Esta fuente indica K2HPO4; el manual BAM de la FDA (no es un paper) indica KH2PO4."
+      ]
+    },
+    {
+      "receta": "agar-nutritivo",
+      "refs": [
+        "arjyal2020"
+      ],
+      "ubicacion": "Tabla 5",
+      "valores_g_L": {
+        "Peptona": 5.0,
+        "NaCl": 5.0,
+        "Extracto de carne": 1.5,
+        "Extracto de levadura": 1.5,
+        "Agar": 15.0
+      },
+      "ph": "7.4 ± 0.2",
+      "discrepancias": [
+        "Es una variante con NaCl y extracto de levadura; la fórmula clásica usa 3 g/L de extracto de carne y no lleva NaCl."
+      ]
+    },
+    {
+      "receta": "pcr-taq",
+      "refs": [
+        "liu2022"
+      ],
+      "ubicacion": "Tabla de reacción PCR (25 µL)",
+      "valores_uL": {
+        "ADN molde": "1 µg de ADN genómico",
+        "Taq": 0.5,
+        "Primer 1 (20 µM)": 0.5,
+        "Primer 2 (20 µM)": 0.5,
+        "Buffer 5×": 5,
+        "dNTPs 10 mM": 1,
+        "ddH2O": 16.5,
+        "Total": 25
+      },
+      "discrepancias": [
+        "La fuente no indica la concentración de la Taq (U/µL) ni el volumen exacto del ADN molde; con 16.5 µL de agua el molde ocupa 1 µL."
+      ]
+    },
+    {
+      "receta": "qpcr-sybr",
+      "refs": [
+        "boehm2023"
+      ],
+      "ubicacion": "Tabla 3",
+      "valores_uL": {
+        "cDNA (1:5)": 4,
+        "Maxima SYBR Green 2×": 6,
+        "Primer F (10 µM)": 0.6,
+        "Primer R (10 µM)": 0.6,
+        "ddH2O": "hasta 12",
+        "Total": 12
+      },
+      "discrepancias": [
+        "Control externo (21/11/2026): la Tabla 3 limita el cDNA a 10 % del volumen pero usa 4/12 µL (33 %)."
+      ]
+    },
+    {
+      "receta": "digestion",
+      "refs": [
+        "xu2009"
+      ],
+      "ubicacion": "Tabla de digestión del vector",
+      "valores": {
+        "Buffer 10×_uL": 5,
+        "ADN_ug_rango": [
+          1,
+          5
+        ],
+        "Enzima_U_por_ug_rango": [
+          2,
+          5
+        ],
+        "Stock enzima_U_uL_rango": [
+          10,
+          20
+        ],
+        "Total_uL": 50
+      },
+      "discrepancias": []
+    },
+    {
+      "receta": "ligacion",
+      "refs": [
+        "gonzalez2010"
+      ],
+      "ubicacion": "Tabla de ligación de clon (20 µL)",
+      "valores": {
+        "Vector_ng": 100,
+        "Inserto_ng": 50,
+        "Buffer T4 5×_uL": 4,
+        "T4 ligasa 1 U/µL_uL": 1,
+        "Total_uL": 20
+      },
+      "discrepancias": []
+    },
+    {
+      "receta": "pbs",
+      "refs": [
+        "turner2023"
+      ],
+      "ubicacion": "Tabla '1× PBS pH 7.5'",
+      "valores_g_L": {
+        "NaCl": 8,
+        "KCl": 0.202,
+        "Na2HPO4": 1.42,
+        "KH2PO4": 0.245
+      },
+      "ph": "7.5",
+      "discrepancias": [
+        "Otros artículos usan 2 mM de KH2PO4 en lugar de 1.8 mM, y pH 7.2–7.4."
+      ]
+    },
+    {
+      "receta": "te",
+      "refs": [
+        "liu2022"
+      ],
+      "ubicacion": "Tabla 'TE buffer (pH=8)'",
+      "valores_por_L": {
+        "Tris 1 M pH 8_mL": 10,
+        "EDTA 0.5 M_mL": 2,
+        "ddH2O_mL": 988
+      },
+      "discrepancias": [
+        "Un artículo de STAR Protocols (PMC9958487) llama 'TE' a una mezcla 10× (100 mM Tris, 10 mM EDTA).",
+        "En la tesis doctoral de Poma Ticona (2019) el TE aparece con 1 mM de EDTA en un capítulo y 0.1 mM en otro; no se usó como fuente."
+      ]
+    },
+    {
+      "receta": "tae50",
+      "refs": [
+        "greenwood2025"
+      ],
+      "ubicacion": "Tabla de TAE 50×",
+      "valores_por_L": {
+        "Tris base_g": 242,
+        "Ácido acético glacial_mL": 57,
+        "EDTA 0.5 M pH 8_mL": 100
+      },
+      "discrepancias": [
+        "La tabla de TAE 50× de PMC10371804 tiene errores de cálculo (37.2 g/L de Na2EDTA·2H2O equivalen a 100 mM, no 10 mM; 57.1 mL de ácido acético equivalen a ~1 M, no 2 M). Se descartó."
+      ]
+    },
+    {
+      "receta": "tbe5",
+      "refs": [
+        "cshTBE2006"
+      ],
+      "ubicacion": "Receta TBE 5×",
+      "valores_por_L": {
+        "Tris base_g": 54,
+        "Ácido bórico_g": 27.5,
+        "EDTA 0.5 M pH 8_mL": 20
+      },
+      "ph": "~8.3 (stock)",
+      "discrepancias": []
+    },
+    {
+      "receta": "caldo-nutritivo",
+      "refs": [
+        "bamM114"
+      ],
+      "tipo_fuente": "manual oficial",
+      "ubicacion": "BAM M114",
+      "valores_g_L": {
+        "Extracto de carne": 3,
+        "Peptona": 5
+      },
+      "ph": "6.8 ± 0.2",
+      "discrepancias": []
+    },
+    {
+      "receta": "tsa",
+      "refs": [
+        "bamM152"
+      ],
+      "tipo_fuente": "manual oficial",
+      "ubicacion": "BAM M152",
+      "valores_g_L": {
+        "Peptona de tripticasa": 15,
+        "Peptona de soya (phytone)": 5,
+        "NaCl": 5,
+        "Agar": 15
+      },
+      "ph": "7.3 ± 0.2",
+      "discrepancias": []
+    },
+    {
+      "receta": "macconkey",
+      "refs": [
+        "bamM91"
+      ],
+      "tipo_fuente": "manual oficial",
+      "ubicacion": "BAM M91",
+      "valores_g_L": {
+        "Proteosa peptona": 3,
+        "Peptona": 17,
+        "Lactosa": 10,
+        "Sales biliares": 1.5,
+        "NaCl": 5,
+        "Rojo neutro": 0.03,
+        "Cristal violeta": 0.001,
+        "Agar": 13.5
+      },
+      "ph": "7.1 ± 0.2",
+      "discrepancias": []
+    },
+    {
+      "receta": "simmons",
+      "refs": [
+        "bamM138"
+      ],
+      "tipo_fuente": "manual oficial",
+      "ubicacion": "BAM M138",
+      "valores_g_L": {
+        "Citrato de sodio": 2,
+        "NaCl": 5,
+        "K2HPO4": 1,
+        "NH4H2PO4": 1,
+        "MgSO4": 0.2,
+        "Azul de bromotimol": 0.08,
+        "Agar": 15
+      },
+      "ph": "6.8 ± 0.2",
+      "discrepancias": [
+        "El manual no especifica el grado de hidratación del citrato de sodio."
+      ]
+    },
+    {
+      "receta": "bpw",
+      "refs": [
+        "bamM192"
+      ],
+      "tipo_fuente": "manual oficial",
+      "ubicacion": "BAM M192",
+      "valores_g_L": {
+        "Peptona": 10,
+        "NaCl": 5,
+        "Na2HPO4": 3.5,
+        "KH2PO4": 1.5
+      },
+      "ph": "7.2 ± 0.2",
+      "discrepancias": []
+    },
+    {
+      "receta": "etanol70",
+      "refs": [
+        "cdc2008"
+      ],
+      "tipo_fuente": "guía oficial",
+      "ubicacion": "Sección Alcohol",
+      "valores": {
+        "Etanol_final_pct": 70,
+        "rango_optimo_pct": [
+          60,
+          90
+        ]
+      },
+      "discrepancias": [
+        "La guía da un rango óptimo (60–90 % v/v); 70 % es el valor elegido dentro del rango."
+      ]
+    },
+    {
+      "receta": "hipoclorito",
+      "refs": [
+        "cdc2008"
+      ],
+      "tipo_fuente": "guía oficial",
+      "ubicacion": "Sección Chlorine and chlorine compounds",
+      "valores": {
+        "factores": {
+          "1:100": 100,
+          "1:10": 10
+        },
+        "lejia_pct": [
+          5.25,
+          6.15
+        ],
+        "ppm_1:10": [
+          5250,
+          6150
+        ]
+      },
+      "discrepancias": []
+    },
+    {
+      "receta": "sds10",
+      "refs": [
+        "cshSDS2006"
+      ],
+      "tipo_fuente": "protocolo publicado (CSH Protocols)",
+      "ubicacion": "Receta SDS (10%) stock solution",
+      "valores_por_100_mL": {
+        "SDS_g": 10
+      },
+      "discrepancias": []
+    },
+    {
+      "receta": "pcr-colonia",
+      "refs": [
+        "liu2022",
+        "gussow1989"
+      ],
+      "tipo_fuente": "paper (adaptada)",
+      "ubicacion": "Mezcla de Liu et al. (2022); método de colonia de Güssow y Clackson (1989)",
+      "valores_uL": {
+        "Buffer 5×": 5,
+        "dNTPs 10 mM": 1,
+        "Primer 1 (20 µM)": 0.5,
+        "Primer 2 (20 µM)": 0.5,
+        "Taq": 0.5,
+        "ddH2O": 17.5,
+        "Total": 25
+      },
+      "discrepancias": [
+        "Adaptación: el 1 µL de ADN molde se reemplaza por agua; la colonia aporta el molde."
+      ]
+    }
+  ],
+  "pendientes": [
+    {
+      "receta": "T&K clásico (Tuovinen y Kelly, 1973)",
+      "motivo": "Original de pago; fuentes secundarias no coinciden. Falta que el revisor técnico defina los valores."
+    }
+  ],
+  "_tipos_de_fuente": "papers revisados por pares; manuales oficiales validados internacionalmente (FDA BAM, guía CDC, Cold Spring Harbor Protocols, colección CCM), aceptados por el responsable técnico el 21/11/2026 y siempre identificados como tales.",
+  "control_externo": {
+    "fecha": "2026-11-21",
+    "metodo": "Revisor independiente (agente sin acceso a este registro) comparó 5 recetas elegidas al azar contra sus fuentes.",
+    "resultado": {
+      "9k-sales": "CON OBSERVACIONES (corregidas)",
+      "agar-nutritivo": "APROBADA",
+      "pda": "APROBADA",
+      "sda": "APROBADA",
+      "qpcr-sybr": "CON OBSERVACIONES (corregida: advertencia añadida)"
+    }
+  }
+}
